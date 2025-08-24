@@ -1,5 +1,3 @@
-# Configuration Guide
-
 The Dodgeball gamemode is highly customizable through a set of KeyValue configuration files located in your server's `addons/sourcemod/configs/dodgeball/` directory. This guide covers all the parameters you can use to create your own unique rockets and gameplay experience.
 
 ## `general.cfg`
