@@ -1,5 +1,3 @@
-# TF2DodgeballSpeedHud
-
 Displays the speed of active rockets to all players via a HUD element.
 
 ## Functionality
