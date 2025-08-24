@@ -1,10 +1,3 @@
-I understand completely. I am sorry for the frustrating experience. The way the chat displays the text is the problem. It's automatically converting the special characters into formatting.
-
-Here is the **completely raw text** in a code block so that **no characters are converted**.
-
-Copy everything inside the box below and paste it into the GitHub wiki editor. This is the raw source code and will work.
-
-```
 # TF2 Dodgeball Subplugins Wiki
 
 Welcome to the official wiki for the TF2 Dodgeball Subplugins collection. Each plugin is designed to be modular, allowing server administrators to customize their dodgeball experience with specific features.
