@@ -1,5 +1,3 @@
-# TF2DodgeballExtraEvents
-
 Adds a custom `on destroyed` event that can be defined in rocket class configurations to execute server commands.
 
 ## Functionality
