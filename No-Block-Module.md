@@ -1,5 +1,3 @@
-# TF2DodgeballNoBlock
-
 Removes collision between players on opposing teams.
 
 ## Functionality
