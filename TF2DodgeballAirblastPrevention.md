@@ -1,4 +1,4 @@
-# TF2AirblastPrevention
+# TF2DodgeballAirblastPrevention
 
 Prevents players from pushing each other with the Pyro's airblast.
 
