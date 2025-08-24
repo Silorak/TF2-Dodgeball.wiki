@@ -1,4 +1,4 @@
-# TF2DodgeballAntiSnipe
+# Dodgeball Anti Snipe Module
 
 Blocks rocket "sniping" (hitting a player who is not the rocket's target) and teamkilling.
 
