@@ -94,6 +94,7 @@ This section defines the entities that fire the rockets. You typically have one 
 -   `"<classname>"`: The percentage chance to spawn a rocket from a specific class. The class name must match a name from the `classes` section and end with a `%`. All percentages for a spawner should add up to 100.
 
 **Example Spawner:**
+```
 "red"
 {
 "max rockets"   "1"
@@ -101,7 +102,7 @@ This section defines the entities that fire the rockets. You typically have one 
 "common%"       "90"
 "nuke%"         "10"
 }
-
+```
 
 ---
 
