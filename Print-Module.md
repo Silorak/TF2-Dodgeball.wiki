@@ -1,5 +1,3 @@
-# TF2DodgeballPrint
-
 Provides utility commands for printing formatted messages to game chat.
 
 ## Functionality
