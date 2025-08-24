@@ -1,5 +1,3 @@
-# TF2DodgeballFFA
-
 Enables a free-for-all (FFA) mode where all rockets are neutral and can be deflected by anyone.
 
 ## Functionality
