@@ -1,5 +1,3 @@
-# TF2 Dodgeball Wiki
-
 Welcome to the official wiki for the TF2 Dodgeball plugin and its modules. This project is designed to be highly customizable, allowing server administrators to tailor their dodgeball experience with a variety of features.
 
 ---
