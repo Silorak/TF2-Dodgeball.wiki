@@ -8,7 +8,7 @@ Welcome to the official wiki for the TF2 Dodgeball Modules collection. Each modu
 
 These are the essential files that make the gamemode function.
 
-* [**Core Plugin**](./Core-Plugin): The main plugin that runs all the core logic for the gamemode.
+* [**Plugin Core**](./Plugin-Core): The main plugin that runs all the core logic for the gamemode.
 * [**Configuration**](./Configuration): Explains how to use `general.cfg` and other files to customize rockets and spawners.
 * [**Translations**](./Translations): Details on how to edit chat messages and add new languages.
 
