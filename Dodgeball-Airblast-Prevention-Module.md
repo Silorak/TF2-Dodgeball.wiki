@@ -1,5 +1,3 @@
-# Dodgeball Airblast Prevention
-
 Prevents players from pushing each other with the Pyro's airblast.
 
 ## Functionality
