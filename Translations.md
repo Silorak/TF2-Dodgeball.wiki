@@ -5,11 +5,12 @@ All chat messages displayed by the core plugin and its modules are stored in the
 The file uses the standard SourceMod phrases format. Each phrase has a unique key, followed by the text for each language enclosed in curly braces.
 
 **Example:**
+```
 "Hud_Enabled"
 {
 "en"        "[{olive}TFDB{default}] Rocket speedometer is now {darkorange}enabled{default}."
 }
-
+```
 
 ## Customization
 
