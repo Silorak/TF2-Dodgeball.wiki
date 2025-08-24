@@ -1,5 +1,3 @@
-# TF2DodgeballTrails
-
 Adds support for custom particle effects and sprite trails on rockets.
 
 ## Functionality
