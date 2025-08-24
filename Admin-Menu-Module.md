@@ -1,5 +1,3 @@
-# TF2DodgeballMenu
-
 Provides a comprehensive in-game admin menu for managing the dodgeball gamemode in real-time.
 
 ## Functionality
