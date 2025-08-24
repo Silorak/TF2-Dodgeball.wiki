@@ -1,5 +1,3 @@
-# Dodgeball Anti Switch
-
 Locks the target of a rocket after it has been deflected by a player.
 
 ## Functionality
