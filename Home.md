@@ -6,7 +6,7 @@ This wiki provides detailed documentation for each subplugin, including its purp
 
 ## Plugin Documentation
 
-Please select a plugin from the list below to view its detailed documentation:
+Please select a sub-plugin from the list below to view its detailed documentation:
 
 * [**TF2AirblastPrevention**](./TF2AirblastPrevention): Prevents players from pushing each other with the Pyro's airblast.
 * [**TF2DodgeballAntiSnipe**](./TF2DodgeballAntiSnipe): Blocks rocket "sniping" and teamkilling.
