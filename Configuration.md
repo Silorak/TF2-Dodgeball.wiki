@@ -9,15 +9,15 @@ This is the main configuration file for the gamemode. It defines the rocket clas
 Each rocket class is a block within the `"classes"` section. It defines the rocket's name, model, sounds, speed, damage, and special behaviors. You can create as many custom rocket classes as you want.
 
 **Example:**
+```
 "common"
 {
 "name"          "Homing Rocket"
 "behaviour"     "homing"
 "damage"        "50"
 "speed"         "875"
-// ... and many more parameters
 }
-
+```
 
 ### Spawners
 
