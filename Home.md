@@ -1,14 +1,17 @@
+# TF2 Dodgeball Wiki
+
 Welcome to the official wiki for the TF2 Dodgeball plugin and its modules. This project is designed to be highly customizable, allowing server administrators to tailor their dodgeball experience with a variety of features.
 
 ---
 
 ## Core Components
 
-These are the essential files that form the foundation of the gamemode. Understanding these is key to running and customizing your server.
+These are the essential files and guides that form the foundation of the gamemode. Start here to get your server up and running.
 
+* [**Installation Guide**](./Installation): A detailed, step-by-step guide to installing the core plugin and optional modules.
 * [**Plugin Core**](./Plugin-Core): An overview of the main `TF2Dodgeball.sp` plugin, which contains all the core logic for the gamemode.
-* [**Plugin Configuration**](./Configuration): A detailed guide on how to use `general.cfg` and other files to create custom rockets and spawners.
-* [**Plugin Translations**](./Translations): Explains how to edit in-game chat messages and add support for new languages.
+* [**Configuration**](./Configuration): A comprehensive guide on how to use `general.cfg` and other files to create custom rockets and spawners.
+* [**Translations**](./Translations): Explains how to edit in-game chat messages and add support for new languages.
 
 ---
 
