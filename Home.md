@@ -1,12 +1,22 @@
-# TF2 Dodgeball Modules Wiki
+# TF2 Dodgeball Subplugin Modules Wiki
 
 Welcome to the official wiki for the TF2 Dodgeball Modules collection. Each module is designed to be plug-and-play, allowing server administrators to customize their dodgeball experience with specific features.
 
-This wiki provides detailed documentation for each module, including its purpose, commands, and configuration variables (Cvars).
+---
 
-## Module Documentation
+## Core Components
 
-Please select a module from the list below to view its detailed documentation:
+These are the essential files that make the gamemode function.
+
+* [**Core Plugin**](./Core-Plugin): The main plugin that runs all the core logic for the gamemode.
+* [**Configuration**](./Configuration): Explains how to use `general.cfg` and other files to customize rockets and spawners.
+* [**Translations**](./Translations): Details on how to edit chat messages and add new languages.
+
+---
+
+## Optional Modules
+
+These are extra plugins that add new features and content to the core gamemode.
 
 * [**Admin Menu Module**](./Admin-Menu-Module): Provides a comprehensive in-game admin menu for real-time management.
 * [**Airblast Prevention Module**](./Airblast-Prevention-Module): Prevents players from pushing each other with the Pyro's airblast.
