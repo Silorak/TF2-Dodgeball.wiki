@@ -1,4 +1,4 @@
-The `TF2Dodgeball.sp` file is the heart of the entire gamemode. It manages all core logic, including rocket spawning, physics, targeting, and player interactions. All other modules hook into this core plugin to add or modify its functionality.
+The `TF2Dodgeball.sp` file is the heart of the entire gamemode. It manages all core logic, including rocket spawning, physics, targeting, and player interactions. All other `modules` hook into this core plugin to add or modify its functionality.
 
 ## Core Features
 
