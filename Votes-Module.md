@@ -1,5 +1,3 @@
-# TF2DodgeballVotes
-
 Allows players to vote on various gameplay modifiers.
 
 ## Functionality
